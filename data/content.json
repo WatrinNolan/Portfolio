@@ -2,7 +2,7 @@
   "profil": {
     "nom": "Watrin Nolan",
     "accroche": "Étudiant en troisième année de licence d'histoire à l'Université du Mans. Également, je suis membre de la 18e promo de la Prépa Égalité des Chances de l'École Supérieure de Journalisme de Lille. Je prépare actuellement les concours de journalisme.",
-    "photo": "Photo_Profil.jpg",
+    "photo": "Photo_Profil.HEIC",
     "cv": "Watrin_Nolan_CV.pdf",
     "email": "watrin.nolan@gmail.com",
     "medias": {
@@ -120,6 +120,90 @@
       "tags": [
         "Radio",
         "Local"
+      ]
+    },
+    {
+      "slug": "vitav-2025-01-17",
+      "titre": "1906, les prémices des 24 Heures du Mans",
+      "date": "2025-01-17",
+      "media": "Vitav",
+      "resume": "Retour sur le premier Grand Prix de France, organisé au Mans en 1906 par l'ACO, ancêtre direct des 24 Heures du Mans.",
+      "url": "pdf/vitav-2025-01-24h-du-mans-1906.pdf",
+      "tags": [
+        "Histoire",
+        "Sport"
+      ]
+    },
+    {
+      "slug": "vitav-2025-03-06",
+      "titre": "Dalì, l'artiste qui peint la mélancolie en chansons",
+      "date": "2025-03-06",
+      "media": "Vitav",
+      "resume": "Portrait d'un jeune rappeur qui mêle rap, chant et mélancolie, à l'occasion de la sortie de son projet Marilyn et de sa tournée.",
+      "url": "pdf/vitav-2025-03-dali.pdf",
+      "tags": [
+        "Culture",
+        "Musique"
+      ]
+    },
+    {
+      "slug": "vitav-2025-04-22",
+      "titre": "Comment Paris s'est-elle transformée au XVIIe siècle ?",
+      "date": "2025-04-22",
+      "media": "Vitav",
+      "resume": "Pont Neuf, Hôtel de Ville, Louvre : trois chantiers qui ont transformé le visage de Paris.",
+      "url": "pdf/vitav-2025-04-paris-17e-siecle.pdf",
+      "tags": [
+        "Histoire",
+        "Culture"
+      ]
+    },
+    {
+      "slug": "vitav-2025-10-02",
+      "titre": "« The Green Suits » : de fervents supporters d'un sport émergent",
+      "date": "2025-10-02",
+      "media": "Vitav",
+      "resume": "Rencontre avec le fondateur de l'association de supporters de Gentle Mates, puis immersion dans la fan zone de la Coupe du monde de Fortnite, à Lyon.",
+      "url": "pdf/vitav-2025-10-the-green-suits.pdf",
+      "tags": [
+        "Esport",
+        "Association"
+      ]
+    },
+    {
+      "slug": "vitav-2025-11-21",
+      "titre": "Au Mans, des étudiants à la rencontre de collégiens",
+      "date": "2025-11-21",
+      "media": "Vitav",
+      "resume": "Dans le cadre des Cordées de la réussite, des collégiens de REP+ découvrent l'enseignement supérieur lors d'ateliers animés par des étudiants de l'université du Mans.",
+      "url": "pdf/vitav-2025-11-cordees-de-la-reussite.pdf",
+      "tags": [
+        "Éducation",
+        "Rencontre"
+      ]
+    },
+    {
+      "slug": "vitav-2026-01-27",
+      "titre": "L'eSport poursuit son essor",
+      "date": "2026-01-27",
+      "media": "Vitav",
+      "resume": "De SpaceWar! aux compétitions actuelles : l'esport est-il un vrai sport, et quel avenir pour lui ?",
+      "url": "pdf/vitav-2026-01-esport-essor.pdf",
+      "tags": [
+        "Esport",
+        "Histoire"
+      ]
+    },
+    {
+      "slug": "vitav-2026-02-07",
+      "titre": "Proche du Mans, BattleKart allie karting et gaming",
+      "date": "2026-02-07",
+      "media": "Vitav",
+      "resume": "À Spay, près du circuit des 24 Heures, rencontre avec le responsable d'une attraction qui mêle karts électriques et jeu vidéo.",
+      "url": "pdf/vitav-2026-02-battlekart.pdf",
+      "tags": [
+        "Loisirs",
+        "Reportage"
       ]
     }
   ]
