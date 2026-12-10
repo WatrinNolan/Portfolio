@@ -1,15 +1,15 @@
 {
   "profil": {
-    "nom": "Votre Nom",
+    "nom": "Watrin Nolan",
     "accroche": "Rédacteur. J'écris des articles, des interviews et des analyses.",
     "photo": "",
-    "email": "vous@exemple.fr",
+    "email": "watrin.nolan@gmail.com",
     "apropos": [
       "Présentez-vous en quelques phrases : votre parcours, les sujets que vous couvrez, les médias pour lesquels vous écrivez.",
       "Un deuxième paragraphe peut préciser votre démarche ou ce que vous recherchez."
     ],
     "liens": [
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/nolan-watrin-372602353/" },
       { "label": "X / Twitter", "url": "https://x.com/" }
     ],
     "mentionLegale": "Les articles externes restent la propriété de leurs médias respectifs."
