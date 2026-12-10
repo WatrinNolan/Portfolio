@@ -2,7 +2,7 @@
   "profil": {
     "nom": "Watrin Nolan",
     "accroche": "Étudiant en troisième année de licence d'histoire à l'Université du Mans. Également, je suis membre de la 18e promo de la Prépa Égalité des Chances de l'École Supérieure de Journalisme de Lille. Je prépare actuellement les concours de journalisme.",
-    "photo": "Photo_Profil.jpg",
+    "photo": "Photo_Profil.HEIC",
     "cv": "Watrin_Nolan_CV.pdf",
     "email": "watrin.nolan@gmail.com",
     "medias": {
@@ -51,36 +51,75 @@
   },
   "articles": [
     {
-      "slug": "exemple-article-externe",
-      "titre": "Titre d'un article publié chez un média",
-      "date": "2026-11-20",
-      "media": "Nom du média",
-      "resume": "Une ou deux phrases qui donnent envie de cliquer. Le lien ouvre l'article sur le site du média.",
-      "url": "https://exemple.fr/mon-article",
+      "slug": "esports-nations-cup-2027-nouveau-format",
+      "titre": "Plus de Nations, plus de joueurs : « Road to Esports Nations Cup » change son format pour 2027",
+      "date": "2026-11-19",
+      "media": "Parlons Esport",
+      "resume": "Reportée à 2027, l'Esports Nations Cup revoit son format : nouvelles qualifications régionales, rosters élargis et création d'un classement des nations.",
+      "url": "https://parlonsesport.com/plus-de-nations-plus-de-joueurs-road-to-esports-nations-cup-change-son-format-pour-2027/",
       "tags": [
+        "Actualités",
+        "Compétitions"
+      ]
+    },
+    {
+      "slug": "m80-boston-call-of-duty-league",
+      "titre": "M80 : le nouveau visage de Boston pour la Call of Duty League",
+      "date": "2026-11-06",
+      "media": "Parlons Esport",
+      "resume": "M80 rachète la place de Boston Breach en CDL et dévoile un roster de quatre joueurs. Retour sur l'histoire de l'organisation et ses résultats sur Valorant, Rainbow Six Siege et Counter-Strike.",
+      "url": "https://parlonsesport.com/m80-le-nouveau-visage-de-boston-pour-la-call-of-duty-league/",
+      "tags": [
+        "Actualités",
+        "Focus"
+      ]
+    },
+    {
+      "slug": "paris-gentle-mates-saison-2026",
+      "titre": "Sacre d'entrée, implosion du roster, reconstruction… Retour sur la saison en dents de scie de Paris Gentle Mates",
+      "date": "2026-08-18",
+      "media": "Parlons Esport",
+      "resume": "Titre au Major 1, tensions dans le vestiaire, remplacement avant le Major de Paris puis quatrième place aux Champs : bilan d'une saison 2026 irrégulière en Call of Duty League.",
+      "url": "https://parlonsesport.com/sacre-dentree-implosion-du-roster-reconstruction-retour-sur-la-saison-en-dents-de-scie-de-paris-gentle-mates/",
+      "tags": [
+        "Focus",
+        "Actualités"
+      ]
+    },
+    {
+      "slug": "radio-alpa-sandrine-lagree",
+      "titre": "Sport en Sarthe – Sandrine Lagrée, championne transplantée",
+      "date": "2026-06-19",
+      "media": "Radio Alpa",
+      "resume": "Interview de Sandrine Lagrée, marraine du Club Élite Sarthe : elle raconte son parcours et la place du sport dans sa reconstruction après un accident puis un cancer.",
+      "url": "https://radioalpa.com/infos-redac/sport-en-sarthe-sandrine-lagree-championne-transplantee/",
+      "tags": [
+        "Radio",
         "Interview"
       ]
     },
     {
-      "slug": "exemple-article-interne",
-      "titre": "Titre d'un article écrit directement sur le site",
-      "date": "2026-12-01",
-      "resume": "Cet article est lu sur le portfolio lui-même, sans lien externe.",
+      "slug": "radio-alpa-24h-commissaire-de-course",
+      "titre": "Sport en Sarthe – Périple jusqu'à Auschwitz – Commissaire de course",
+      "date": "2026-06-05",
+      "media": "Radio Alpa",
+      "resume": "Chronique sur les origines des 24 Heures du Mans, puis rencontre avec Sharon Kuzaj, commissaire de course, pour découvrir ce métier.",
+      "url": "https://radioalpa.com/infos-redac/sport-en-sarthe-periple-jusqua-aushwitz-commissaire-de-course/",
       "tags": [
-        "Analyse"
-      ],
-      "contenu": [
-        "Chaque élément de cette liste est un paragraphe.",
-        {
-          "titre": "Un intertitre"
-        },
-        "Vous pouvez aussi insérer une image avec un crédit.",
-        {
-          "image": "assets/exemple.jpg",
-          "alt": "Description de l'image",
-          "credit": "Crédit photo : Nom"
-        },
-        "Et continuer à écrire après l'image."
+        "Radio",
+        "Interview"
+      ]
+    },
+    {
+      "slug": "radio-alpa-fete-quartiers-nord-est",
+      "titre": "La fête des Quartiers Nord-Est se prépare",
+      "date": "2026-05-28",
+      "media": "Radio Alpa",
+      "resume": "À quelques jours de la fête du 30 mai à la maison de quartier Moustaki, rencontre avec les organisateurs de la MJC Prévert.",
+      "url": "https://radioalpa.com/infos-redac/la-fete-des-quartiers-nord-est-se-prepare/",
+      "tags": [
+        "Radio",
+        "Local"
       ]
     }
   ]
