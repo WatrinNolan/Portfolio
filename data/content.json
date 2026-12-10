@@ -9,22 +9,27 @@
       "actuel": [
         {
           "nom": "Parlons Esport",
-          "url": "",
-          "role": "Rédacteur"
+          "url": "https://parlonsesport.com",
+          "role": "Rédacteur",
+          "logo": "logo-parlons.png"
         }
       ],
       "passe": [
         {
           "nom": "Matepedia",
-          "url": ""
+          "url": "https://matepedia.com/fr",
+          "logo": "logo-matepedia.png"
         },
         {
           "nom": "Vitav",
-          "url": ""
+          "url": "",
+          "logo": "logo-vitav.png",
+          "note": "Site indisponible"
         },
         {
           "nom": "Radio Alpa",
-          "url": ""
+          "url": "https://radioalpa.com",
+          "logo": "logo-radioalpa.png"
         }
       ]
     },
