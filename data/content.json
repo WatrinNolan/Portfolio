@@ -47,11 +47,13 @@
     "liens": [
       {
         "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/nolan-watrin-372602353/"
+        "url": "https://www.linkedin.com/in/nolan-watrin-372602353/",
+        "detail": "Mon profil"
       },
       {
         "label": "X / Twitter",
-        "url": "https://x.com/"
+        "url": "https://x.com/ParlonsCOD",
+        "detail": "@ParlonsCOD"
       }
     ],
     "mentionLegale": "Les articles et visuels restent la propriété de leurs médias respectifs."
@@ -150,9 +152,7 @@
       "url": "vitav-2025-01-24h-du-mans-1906.pdf",
       "tags": [
         "Chronique"
-      ],
-      "image": "vitav-2025-01-apercu.jpg",
-      "alt": "Image principale de l'article"
+      ]
     },
     {
       "slug": "vitav-2025-03-06",
@@ -163,9 +163,7 @@
       "url": "vitav-2025-03-dali.pdf",
       "tags": [
         "Chronique"
-      ],
-      "image": "vitav-2025-03-apercu.jpg",
-      "alt": "Image principale de l'article"
+      ]
     },
     {
       "slug": "vitav-2025-04-22",
@@ -176,9 +174,7 @@
       "url": "vitav-2025-04-paris-17e-siecle.pdf",
       "tags": [
         "Chronique"
-      ],
-      "image": "vitav-2025-04-apercu.jpg",
-      "alt": "Image principale de l'article"
+      ]
     },
     {
       "slug": "vitav-2025-10-02",
@@ -189,9 +185,7 @@
       "url": "vitav-2025-10-the-green-suits.pdf",
       "tags": [
         "Reportage"
-      ],
-      "image": "vitav-2025-10-apercu.jpg",
-      "alt": "Image principale de l'article"
+      ]
     },
     {
       "slug": "vitav-2025-11-21",
@@ -202,9 +196,7 @@
       "url": "vitav-2025-11-cordees-de-la-reussite.pdf",
       "tags": [
         "Reportage"
-      ],
-      "image": "vitav-2025-11-apercu.jpg",
-      "alt": "Image principale de l'article"
+      ]
     },
     {
       "slug": "vitav-2026-01-27",
@@ -215,9 +207,7 @@
       "url": "vitav-2026-01-esport-essor.pdf",
       "tags": [
         "Esport"
-      ],
-      "image": "vitav-2026-01-apercu.jpg",
-      "alt": "Image principale de l'article"
+      ]
     },
     {
       "slug": "vitav-2026-02-07",
@@ -228,9 +218,7 @@
       "url": "vitav-2026-02-battlekart.pdf",
       "tags": [
         "Reportage"
-      ],
-      "image": "vitav-2026-02-apercu.jpg",
-      "alt": "Image principale de l'article"
+      ]
     },
     {
       "slug": "matepedia-kaysans-showdown-viii",
