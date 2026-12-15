@@ -223,6 +223,36 @@
         "Loisirs",
         "Reportage"
       ]
+    },
+    {
+      "slug": "matepedia-kaysans-showdown-viii",
+      "titre": "Paris Gentle Mates à la conquête du « Kaysan's Showdown VIII »",
+      "date": "2025-12-02",
+      "media": "Matepedia",
+      "resume": "Compte rendu match par match du tournoi de pré-saison Call of Duty remporté par le nouveau roster de Paris Gentle Mates, avec une finale face à Optic Texas.",
+      "url": "https://matepedia.com/en/article/paris-gentle-mates-a-la-conquete-du-kaysans-showdown-viii",
+      "image": "https://cdn.matepedia.com/articles/paris-gentle-mates-a-la-conquete-du-kaysans-showdown-viii.jpeg",
+      "alt": "Visuel de l'article sur le Kaysan's Showdown VIII",
+      "credit": "Matepedia",
+      "tags": [
+        "Compétitions",
+        "Actualités"
+      ]
+    },
+    {
+      "slug": "matepedia-gentle-mates-fgc",
+      "titre": "Une nouvelle aventure pour Gentle Mates 🥊",
+      "date": "2025-11-29",
+      "media": "Matepedia",
+      "resume": "Gentle Mates entre dans la Fighting Games Community avec Wawa et RZA : histoire de la FGC, présentation des deux recrues et premier titre au Mindset 2025.",
+      "url": "https://matepedia.com/en/article/une-nouvelle-aventure-pour-gentle-mates",
+      "image": "https://cdn.matepedia.com/articles/une-nouvelle-aventure-pour-gentle-mates.jpeg",
+      "alt": "Visuel de l'arrivée de Gentle Mates dans la Fighting Games Community",
+      "credit": "Matepedia",
+      "tags": [
+        "Actualités",
+        "Focus"
+      ]
     }
   ]
 }
