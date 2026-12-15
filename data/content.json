@@ -1,4 +1,11 @@
 {
+  "categories": [
+    "Actualité",
+    "Esport",
+    "Chronique",
+    "Radio",
+    "Reportage"
+  ],
   "profil": {
     "nom": "Watrin Nolan",
     "accroche": "Étudiant en troisième année de licence d'histoire à l'Université du Mans. Également, je suis membre de la 18e promo de la Prépa Égalité des Chances de l'École Supérieure de Journalisme de Lille. Je prépare actuellement les concours de journalisme.",
@@ -58,8 +65,7 @@
       "resume": "Reportée à 2027, l'Esports Nations Cup revoit son format : nouvelles qualifications régionales, rosters élargis et création d'un classement des nations.",
       "url": "https://parlonsesport.com/plus-de-nations-plus-de-joueurs-road-to-esports-nations-cup-change-son-format-pour-2027/",
       "tags": [
-        "Actualités",
-        "Compétitions"
+        "Actualité"
       ],
       "image": "https://parlonsesport.com/wp-content/uploads/2026/11/Esport-Nation-Cup.webp",
       "alt": "Visuel de l'Esports Nations Cup 2027",
@@ -73,8 +79,7 @@
       "resume": "M80 rachète la place de Boston Breach en CDL et dévoile un roster de quatre joueurs. Retour sur l'histoire de l'organisation et ses résultats sur Valorant, Rainbow Six Siege et Counter-Strike.",
       "url": "https://parlonsesport.com/m80-le-nouveau-visage-de-boston-pour-la-call-of-duty-league/",
       "tags": [
-        "Actualités",
-        "Focus"
+        "Actualité"
       ],
       "image": "https://parlonsesport.com/wp-content/uploads/2026/11/minia-article.png",
       "alt": "Annonce du roster M80 Boston pour la CDL 2027",
@@ -88,8 +93,7 @@
       "resume": "Titre au Major 1, tensions dans le vestiaire, remplacement avant le Major de Paris puis quatrième place aux Champs : bilan d'une saison 2026 irrégulière en Call of Duty League.",
       "url": "https://parlonsesport.com/sacre-dentree-implosion-du-roster-reconstruction-retour-sur-la-saison-en-dents-de-scie-de-paris-gentle-mates/",
       "tags": [
-        "Focus",
-        "Actualités"
+        "Esport"
       ],
       "image": "https://parlonsesport.com/wp-content/uploads/2026/08/HLzzGsQW4AAaIQa-scaled.jpg",
       "alt": "Paris Gentle Mates au Major IV, à la Défense Arena",
@@ -103,8 +107,7 @@
       "resume": "Interview de Sandrine Lagrée, marraine du Club Élite Sarthe : elle raconte son parcours et la place du sport dans sa reconstruction après un accident puis un cancer.",
       "url": "https://radioalpa.com/infos-redac/sport-en-sarthe-sandrine-lagree-championne-transplantee/",
       "tags": [
-        "Radio",
-        "Interview"
+        "Radio"
       ],
       "image": "https://radioalpa.com/wp-content/uploads/2026/06/sport-sandrine-lagree.jpg",
       "alt": "Visuel de l'émission Sport en Sarthe consacré à Sandrine Lagrée",
@@ -118,8 +121,7 @@
       "resume": "Chronique sur les origines des 24 Heures du Mans, puis rencontre avec Sharon Kuzaj, commissaire de course, pour découvrir ce métier.",
       "url": "https://radioalpa.com/infos-redac/sport-en-sarthe-periple-jusqua-aushwitz-commissaire-de-course/",
       "tags": [
-        "Radio",
-        "Interview"
+        "Radio"
       ],
       "image": "https://radioalpa.com/wp-content/uploads/2026/06/sport-commissaire-de-course-1.jpg",
       "alt": "Visuel de l'émission Sport en Sarthe sur les commissaires de course",
@@ -133,8 +135,7 @@
       "resume": "À quelques jours de la fête du 30 mai à la maison de quartier Moustaki, rencontre avec les organisateurs de la MJC Prévert.",
       "url": "https://radioalpa.com/infos-redac/la-fete-des-quartiers-nord-est-se-prepare/",
       "tags": [
-        "Radio",
-        "Local"
+        "Radio"
       ],
       "image": "https://radioalpa.com/wp-content/uploads/2026/05/vie-cult-fete-quartier-nord-est-scaled.jpeg",
       "alt": "Visuel de la fête des quartiers Nord-Est du Mans",
@@ -148,8 +149,7 @@
       "resume": "Retour sur le premier Grand Prix de France, organisé au Mans en 1906 par l'ACO, ancêtre direct des 24 Heures du Mans.",
       "url": "pdf/vitav-2025-01-24h-du-mans-1906.pdf",
       "tags": [
-        "Histoire",
-        "Sport"
+        "Chronique"
       ]
     },
     {
@@ -160,8 +160,7 @@
       "resume": "Portrait d'un jeune rappeur qui mêle rap, chant et mélancolie, à l'occasion de la sortie de son projet Marilyn et de sa tournée.",
       "url": "pdf/vitav-2025-03-dali.pdf",
       "tags": [
-        "Culture",
-        "Musique"
+        "Chronique"
       ]
     },
     {
@@ -172,8 +171,7 @@
       "resume": "Pont Neuf, Hôtel de Ville, Louvre : trois chantiers qui ont transformé le visage de Paris.",
       "url": "pdf/vitav-2025-04-paris-17e-siecle.pdf",
       "tags": [
-        "Histoire",
-        "Culture"
+        "Chronique"
       ]
     },
     {
@@ -184,8 +182,7 @@
       "resume": "Rencontre avec le fondateur de l'association de supporters de Gentle Mates, puis immersion dans la fan zone de la Coupe du monde de Fortnite, à Lyon.",
       "url": "pdf/vitav-2025-10-the-green-suits.pdf",
       "tags": [
-        "Esport",
-        "Association"
+        "Reportage"
       ]
     },
     {
@@ -196,8 +193,7 @@
       "resume": "Dans le cadre des Cordées de la réussite, des collégiens de REP+ découvrent l'enseignement supérieur lors d'ateliers animés par des étudiants de l'université du Mans.",
       "url": "pdf/vitav-2025-11-cordees-de-la-reussite.pdf",
       "tags": [
-        "Éducation",
-        "Rencontre"
+        "Reportage"
       ]
     },
     {
@@ -208,8 +204,7 @@
       "resume": "De SpaceWar! aux compétitions actuelles : l'esport est-il un vrai sport, et quel avenir pour lui ?",
       "url": "pdf/vitav-2026-01-esport-essor.pdf",
       "tags": [
-        "Esport",
-        "Histoire"
+        "Esport"
       ]
     },
     {
@@ -220,7 +215,6 @@
       "resume": "À Spay, près du circuit des 24 Heures, rencontre avec le responsable d'une attraction qui mêle karts électriques et jeu vidéo.",
       "url": "pdf/vitav-2026-02-battlekart.pdf",
       "tags": [
-        "Loisirs",
         "Reportage"
       ]
     },
@@ -235,8 +229,7 @@
       "alt": "Visuel de l'article sur le Kaysan's Showdown VIII",
       "credit": "Matepedia",
       "tags": [
-        "Compétitions",
-        "Actualités"
+        "Esport"
       ]
     },
     {
@@ -250,8 +243,7 @@
       "alt": "Visuel de l'arrivée de Gentle Mates dans la Fighting Games Community",
       "credit": "Matepedia",
       "tags": [
-        "Actualités",
-        "Focus"
+        "Actualité"
       ]
     }
   ]
