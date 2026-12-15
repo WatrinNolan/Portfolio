@@ -56,7 +56,8 @@
         "detail": "@ParlonsCOD"
       }
     ],
-    "mentionLegale": "Les articles et visuels restent la propriété de leurs médias respectifs."
+    "mentionLegale": "Les articles et visuels restent la propriété de leurs médias respectifs.",
+    "description": "Étudiant en histoire se destinant au journalisme. Articles, chroniques, reportages et radio."
   },
   "articles": [
     {
@@ -248,5 +249,51 @@
         "Actualité"
       ]
     }
-  ]
+  ],
+  "parcours": {
+    "titre": "Mon parcours",
+    "intro": "Une phrase pour résumer votre chemin jusqu'ici (à remplacer).",
+    "etapes": [
+      {
+        "titre": "Titre de l'étape 1",
+        "date": "Période (à remplacer)",
+        "texte": [
+          "Texte à remplacer : racontez cette étape en quelques phrases."
+        ],
+        "image": "",
+        "alt": "",
+        "credit": ""
+      },
+      {
+        "titre": "Titre de l'étape 2",
+        "date": "Période (à remplacer)",
+        "texte": [
+          "Texte à remplacer : racontez cette étape en quelques phrases."
+        ],
+        "image": "",
+        "alt": "",
+        "credit": ""
+      },
+      {
+        "titre": "Titre de l'étape 3",
+        "date": "Période (à remplacer)",
+        "texte": [
+          "Texte à remplacer : racontez cette étape en quelques phrases."
+        ],
+        "image": "",
+        "alt": "",
+        "credit": ""
+      },
+      {
+        "titre": "Titre de l'étape 4",
+        "date": "Période (à remplacer)",
+        "texte": [
+          "Texte à remplacer : racontez cette étape en quelques phrases."
+        ],
+        "image": "",
+        "alt": "",
+        "credit": ""
+      }
+    ]
+  }
 }
