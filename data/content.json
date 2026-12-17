@@ -252,47 +252,34 @@
   ],
   "parcours": {
     "titre": "Mon parcours",
-    "intro": "Une phrase pour résumer votre chemin jusqu'ici (à remplacer).",
+    "intro": "Trois étapes qui m'ont fait découvrir le métier de journaliste : la presse locale, la radio, puis l'esport.",
     "etapes": [
       {
-        "titre": "Titre de l'étape 1",
-        "date": "Période (à remplacer)",
+        "titre": "Passage chez Vitav",
         "texte": [
-          "Texte à remplacer : racontez cette étape en quelques phrases."
+          "J'ai rejoint Vitav, un journal numérique local, en janvier 2025 pour y faire de la pige, sur toutes les thématiques possibles. J'ai ainsi pu écrire des articles historiques, des interviews, des portraits et des reportages de terrain.",
+          "Cette diversité de sujets m'a appris à m'adapter rapidement, à construire un angle et à soigner mon écriture, pour que chaque article soit à la fois clair et agréable à lire."
         ],
-        "image": "",
-        "alt": "",
-        "credit": ""
+        "logo": "logo-vitav-grand.png",
+        "alt": "Logo de Vitav"
       },
       {
-        "titre": "Titre de l'étape 2",
-        "date": "Période (à remplacer)",
+        "titre": "Mon stage chez Radio Alpa",
         "texte": [
-          "Texte à remplacer : racontez cette étape en quelques phrases."
+          "Dans le cadre de mes études, j'ai effectué un stage de dix jours au sein de la rédaction de Radio Alpa. J'y ai vraiment découvert le quotidien d'un journaliste : proposer des sujets, les défendre, puis les réaliser. J'ai ainsi réalisé deux interviews en direct, deux interviews enregistrées et deux passages en émission enregistrée.",
+          "Encadré par des journalistes, j'ai appris à gérer mon stress à l'antenne, à aller vers les gens, à travailler en équipe et à faire du montage audio sur Audacity."
         ],
-        "image": "",
-        "alt": "",
-        "credit": ""
+        "logo": "logo-radioalpa-grand.png",
+        "alt": "Logo de Radio Alpa"
       },
       {
-        "titre": "Titre de l'étape 3",
-        "date": "Période (à remplacer)",
+        "titre": "Parlons Esport COD",
         "texte": [
-          "Texte à remplacer : racontez cette étape en quelques phrases."
+          "Aujourd'hui, en parallèle de mes études et de ma préparation aux concours de journalisme, je suis bénévole chez Parlons Esport, un journal associatif consacré à l'esport, où j'écris des articles sur cette thématique. Je suis également à l'initiative de la branche Call of Duty.",
+          "Je gère le compte X de cette branche et j'y publie les contenus, en collaboration avec un autre journaliste. J'y ai appris à communiquer sur les réseaux sociaux et à utiliser Figma, un logiciel de graphisme."
         ],
-        "image": "",
-        "alt": "",
-        "credit": ""
-      },
-      {
-        "titre": "Titre de l'étape 4",
-        "date": "Période (à remplacer)",
-        "texte": [
-          "Texte à remplacer : racontez cette étape en quelques phrases."
-        ],
-        "image": "",
-        "alt": "",
-        "credit": ""
+        "logo": "logo-parlons-cod.jpg",
+        "alt": "Logo de Parlons Esport COD"
       }
     ]
   }
